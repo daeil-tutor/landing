@@ -1,0 +1,62 @@
+/* ==============================================
+   Primitives — 원시 색상값 (직접 사용 금지)
+   ============================================== */
+:root {
+  /* 중립 계열 */
+  --primitive-black:    #000000;
+  --primitive-gray-950: #181818;
+  --primitive-gray-900: #202124;
+  --primitive-gray-600: #5f6368;
+  --primitive-gray-500: #696969;
+  --primitive-gray-400: #989898;
+  --primitive-gray-200: #dadce0;
+  --primitive-white:    #ffffff;
+
+  /* 그린 계열 */
+  --primitive-green-50:  #e6f3ef;
+  --primitive-green-400: #6c9464;
+  --primitive-green-500: #01875f;
+  --primitive-green-700: #056449;
+
+  /* 블루 계열 */
+  --primitive-blue-200: #c1d4de;
+  --primitive-blue-300: #68b0c3;
+  --primitive-blue-400: #638cb4;
+  --primitive-blue-600: #0179ca;
+
+  /* 레드 계열 */
+  --primitive-red-600: #c71c56;
+}
+
+/* ==============================================
+   Semantic — Figma 변수 (/ → - 변환)
+   출처: Figma 파일 NY8jwcHn0UWN864pc8fBgj
+   ============================================== */
+:root {
+  /* neutral — 중립 텍스트/아이콘 */
+  --neutral-variant:   var(--primitive-gray-400);
+  --neutral-variant-1: var(--primitive-gray-950);
+  --neutral-variant-2: var(--primitive-black);
+  --neutral-variant-3: var(--primitive-gray-500);
+
+  /* border — 구분선/테두리 */
+  --border-default:   var(--primitive-blue-400);
+  --border-default-1: var(--primitive-gray-200);
+  --border-default-2: var(--primitive-blue-600);
+  --border-default-3: var(--primitive-red-600);
+
+  /* background — 배경색 */
+  --background-primary:   var(--primitive-green-50);
+  --background-secondary: var(--primitive-blue-200);
+
+  /* text — 텍스트 색상 */
+  --text-primary:     var(--primitive-gray-900);
+  --text-secondary:   var(--primitive-gray-600);
+  --text-secondary-1: var(--primitive-white);
+  --text-secondary-2: var(--primitive-green-700);
+  --text-secondary-3: var(--primitive-green-500);
+
+  /* accent — 강조/포인트 */
+  --accent-primary:   var(--primitive-green-400);
+  --accent-primary-1: var(--primitive-blue-300);
+}
